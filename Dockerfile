@@ -9,7 +9,7 @@ RUN CGO_ENABLED=0 go build -trimpath \
     -ldflags "-s -w -X github.com/polymatx/opsgate/internal/version.Version=${VERSION} -X github.com/polymatx/opsgate/internal/version.Commit=${COMMIT}" \
     -o /out/opsgate ./cmd/opsgate
 
-FROM alpine:3.24
+FROM alpine:3.25
 LABEL io.modelcontextprotocol.server.name="io.github.polymatx/opsgate" \
       org.opencontainers.image.source="https://github.com/polymatx/opsgate" \
       org.opencontainers.image.description="The safety gate between AI agents and your servers: typed, policy-checked, audited operations over MCP." \
